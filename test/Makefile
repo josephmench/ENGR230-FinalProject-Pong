@@ -6,8 +6,7 @@ SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
-PROJECT_SOURCES = project.v
-
+PROJECT_SOURCES = project.v vga_control.v player_control.v opponent_control.v ball_control.v initials_display.v pixel_generator.v pong_top.v
 ifneq ($(GATES),yes)
 
 # RTL simulation:
